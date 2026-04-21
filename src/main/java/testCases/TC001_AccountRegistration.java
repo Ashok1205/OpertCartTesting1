@@ -14,7 +14,7 @@ public class TC001_AccountRegistration extends BaseClass {
         LogInPage logInPage = new LogInPage(driver);
 logInPage.clickMyAccount();
 logInPage.clickRegistrationLink();
-
+        logger.info("**************************Registration Page sucessfully launched *************************");
         RegistrationPage registrationPage = new RegistrationPage(driver);
         registrationPage.setFirstName(randonString());
         registrationPage.setLastName(randonString());
@@ -29,6 +29,7 @@ logInPage.clickRegistrationLink();
         registrationPage.clickContinueBtn();
 
         registrationPage.sucessMsg().equalsIgnoreCase("Your Account Has Been Created!");
+        logger.info("**************************Your Account Has Been Created!  *************************");
         registrationPage.clickContinueBtn2();
     }
 }
