@@ -13,6 +13,11 @@ public class MyAccountPage extends  BasePage{
     @FindBy(xpath = "//div[@id=\"content\"]//h2[contains(text(),\"My Account\")]")
     WebElement MyAccount ;
 
+    @FindBy (xpath = "//span[contains(text(),\"My Account\")]")
+    WebElement myAccountHeader ;
+
+    @FindBy(xpath = "//div[@class=\"list-group\"]//a[contains(text(),\"Logout\")]")
+    WebElement logOut ;
 
     public boolean setMyAccount() {
         try {
@@ -21,6 +26,12 @@ public class MyAccountPage extends  BasePage{
             return false;
         }
 
+    }
+    public void clickMyAccount(){
+        myAccountHeader.click();
+    }
+    public void clickLogOut(){
+        logOut.click();
     }
 
 }
