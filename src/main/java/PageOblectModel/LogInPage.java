@@ -15,6 +15,9 @@ public class LogInPage extends  BasePage{
     @FindBy(xpath = "//a[contains(text(),\"Register\")]")
     WebElement registerationLink ;
 
+    @FindBy(xpath = "//a[contains(text(),\"Login\")]")
+    WebElement logInpage ;
+
 public void clickMyAccount(){
     myAccount.click();
 }
@@ -22,4 +25,8 @@ public void clickMyAccount(){
 public void clickRegistrationLink(){
     registerationLink.click();
 }
+
+    public void clickLoginPage(){
+        logInpage.click();
+    }
 }
